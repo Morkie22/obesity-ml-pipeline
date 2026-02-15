@@ -1,0 +1,6 @@
+{
+  "roc_auc": 0.966863225486193,
+  "average_precision": 0.3399375811134588,
+  "train_rows": 20000,
+  "test_rows": 5000
+}
